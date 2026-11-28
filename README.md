@@ -1,4 +1,3 @@
-Hello, I am Gerald Freislich a former Research Assistant and student at the University of Adelaide.
-I enjoy mainly Machine Learning and Data Science tasks and have been working for the past while in the Graph based Machine Learning space.
-Most of my recent work has been in Machine Learning research because I have fundamental questions about the field which have insufficient or non-existent answers.
-I hope you enjoy looking through my work :)
+Hello, I am Gerald Freislich a Software Engineer with Lockheed Martin.
+I have experience in Embedded Systems, although most of my projects do not involve Embedded work.
+I also have experience in Graph-theoretic and applied Machine Learning, alongside some full stack work.
